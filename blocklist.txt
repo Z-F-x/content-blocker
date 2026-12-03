@@ -1,0 +1,16 @@
+# One domain per line. Subdomains must be listed explicitly (hosts file has no wildcards).
+# Bare domains also get www. added automatically.
+
+# 4chan
+4chan.org
+boards.4chan.org
+sys.4chan.org
+find.4chan.org
+is2.4chan.org
+4channel.org
+boards.4channel.org
+sys.4channel.org
+4cdn.org
+i.4cdn.org
+s.4cdn.org
+a.4cdn.org
