@@ -139,3 +139,7 @@ rm -rf ~/Library/Application\ Support/ContentBlocker ~/Applications/Content\ Blo
 | `gui.applescript` | Source of the GUI app |
 | `install.sh` | Copies the files out of `~/Documents` and builds the app |
 | `test.sh` | Self-test against a temporary hosts file |
+
+## License
+
+MIT, see [LICENSE](LICENSE). Blocklists from [StevenBlack/hosts](https://github.com/StevenBlack/hosts) (MIT).
